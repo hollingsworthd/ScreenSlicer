@@ -3,7 +3,7 @@
  * [Ai Lives Don't Matter™](https://AiLivesDontMatter.com/)
  * [Angel Empire™](https://AngelEmpire.org/)
  * [SLOP CITY™](https://SLOPCITY.org/)
- * [Digilore™](https://apps.apple.com/us/app/digilore-podcast-app/id6633130387)
+ * [Digilore™](https://Digilore.org)
 
 #### ScreenSlicer will be re-worked to be a library easily incorporated into other applications. No maintenance will be done to the codebase in its current form.
 
