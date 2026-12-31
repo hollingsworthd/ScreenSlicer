@@ -1,8 +1,6 @@
 ### Thank you to our sponsors!
  * [Cold War 2™](https://ColdWar2.org/)
  * [Ai Lives Don't Matter™](https://AiLivesDontMatter.com/)
- * [Empire Angel™](https://EmpireAngel.org/)
- * [SLOP CITY™](https://SLOPCITY.org/)
  * [Digilore™](https://Digilore.org)
 
 #### ScreenSlicer will be re-worked to be a library easily incorporated into other applications. No maintenance will be done to the codebase in its current form.
